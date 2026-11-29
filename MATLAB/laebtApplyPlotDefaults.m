@@ -1,0 +1,20 @@
+function laebtApplyPlotDefaults()
+set(groot,'DefaultAxesFontSize',18);
+set(groot,'DefaultTextFontSize',18);
+set(groot,'DefaultLineLineWidth',2);
+set(groot,'DefaultAxesXGrid','on');
+set(groot,'DefaultAxesYGrid','on');
+set(groot,'DefaultAxesGridLineStyle','--');
+set(groot,'DefaultLineMarkerSize',8);
+set(groot,'defaultTextInterpreter','latex');
+set(groot,'defaultAxesTickLabelInterpreter','latex');
+set(groot,'defaultLegendInterpreter','latex');
+set(groot,'defaultFigureColor','w');
+set(groot,'defaultAxesColor','w');
+set(groot,'defaultLegendColor','w');
+set(groot,'defaultAxesXColor','k');
+set(groot,'defaultAxesYColor','k');
+set(groot,'defaultAxesZColor','k');
+set(groot,'defaultTextColor','k');
+set(groot,'defaultLegendTextColor','k');
+end
